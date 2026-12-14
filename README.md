@@ -1,68 +1,80 @@
-# TravelScope — Tourism Experience Analytics
+# 🌍 TravelScope — Tourism Experience Analytics
 
-TravelScope is a tourism analytics project that explores visitor ratings, travel preferences, and attraction trends. It combines data preparation and exploratory data analysis in a Jupyter Notebook with machine-learning prediction features in an interactive Streamlit dashboard.
+TravelScope is a Tourism Analytics and Machine Learning project that explores visitor ratings, travel preferences, and attraction trends. It combines data preparation and exploratory data analysis in Jupyter Notebook with machine-learning prediction features in an interactive Streamlit dashboard.
 
-> **Project type:** Data Analytics + Machine Learning + Streamlit  
-> **Dashboard:** TravelScope — Tourism Experience Analytics
+**Project Type:** Data Analytics | Machine Learning | Streamlit  
+**Dashboard:** TravelScope — Tourism Experience Analytics
 
-## Project highlights
+## 🎥 Project Demo
+
+Watch the TravelScope dashboard demonstration:
+
+[▶ Watch TravelScope Demo](demo/TravelScope-Demo.mp4)
+
+The demo showcases all four dashboard pages, including rating prediction, visit mode prediction, and attraction exploration.
+
+## ✨ Project Highlights
 
 - Load and combine tourism datasets into a master dataset.
-- Check data quality, missing values, duplicates, and key relationships.
+- Perform data quality checks, missing-value analysis, duplicate checks, and relationship validation.
 - Explore visitor ratings, visit modes, attraction popularity, and attraction categories.
-- Predict an attraction rating from selected visitor/trip details.
-- Predict a likely visit mode from selected trip details.
-- Explore attractions through an interactive Streamlit interface.
+- Predict attraction ratings using a trained machine-learning model.
+- Predict likely visit modes using a trained classification model.
+- Explore attractions through an interactive Streamlit dashboard.
 
-## Dashboard pages
+## 📊 Dashboard Pages
 
-1. **Overview** — high-level tourism metrics and exploratory charts.
-2. **Rating Prediction** — predicts an estimated attraction rating using the trained model.
-3. **Visit Mode Prediction** — predicts the likely visit mode using the trained classifier.
-4. **Attraction Explorer** — browse and explore attraction information.
+1. **Overview** — High-level tourism metrics and exploratory charts.
+2. **Rating Prediction** — Predicts an estimated attraction rating using the trained model.
+3. **Visit Mode Prediction** — Predicts the likely visit mode using the trained classifier.
+4. **Attraction Explorer** — Browse and explore attraction information.
 
-## Technology stack
+## 🛠️ Technology Stack
 
 - Python
-- pandas and NumPy
-- scikit-learn
+- Pandas and NumPy
+- Scikit-learn
 - Plotly
 - Streamlit
 - Jupyter Notebook
-- joblib / pickle for loading saved model artifacts
+- Joblib / Pickle
 
-## Repository structure
+## 📁 Repository Structure
 
 ```text
 Tourism-Experience-Analytics/
-├── Labmentix2.ipynb                 # Data preparation, EDA, and model development notebook
-├── L2-app.py                        # Streamlit dashboard
+│
+├── Labmentix2.ipynb
+├── L2-app.py
 ├── README.md
 ├── requirements.txt
 ├── .gitignore
 ├── LICENSE
+│
+├── demo/
+│   └── TravelScope-Demo.mp4
+│
+├── screenshots/
+│
 ├── data/
 │   └── processed/
 │       └── tourism_master_dataset.csv
+│
 └── models/
     ├── rating_prediction_model.pkl
     └── visit_mode_classification_model.pkl
 ```
 
-The `data/processed/` and `models/` folders in this starter package contain `.gitkeep` placeholders. Put your actual project artifacts in those folders before running the app. Keep the filenames exactly as shown because the app expects those paths and names.
+## 🚀 Getting Started
 
-## Getting started
-
-### 1. Clone the repository
+### 1. Clone the Repository
 
 ```bash
-git clone https://github.com/YOUR-USERNAME/Tourism-Experience-Analytics.git
+git clone https://github.com/PTarmale/Tourism-Experience-Analytics.git
 cd Tourism-Experience-Analytics
 ```
 
-Replace `YOUR-USERNAME` with your GitHub username.
-
-### 2. Create and activate a virtual environment (recommended)
+### 2. Create a Virtual Environment
 
 **Windows:**
 
@@ -78,16 +90,16 @@ python3 -m venv .venv
 source .venv/bin/activate
 ```
 
-### 3. Install dependencies
+### 3. Install Dependencies
 
 ```bash
 python -m pip install --upgrade pip
 pip install -r requirements.txt
 ```
 
-### 4. Add the data and trained models
+### 4. Add Dataset and Trained Models
 
-Make sure these files exist:
+Make sure the following files are available:
 
 ```text
 data/processed/tourism_master_dataset.csv
@@ -95,63 +107,68 @@ models/rating_prediction_model.pkl
 models/visit_mode_classification_model.pkl
 ```
 
-The processed CSV and model files are required by the dashboard. They are not included in this starter package; copy them from your completed local project. Only publish data and model artifacts that you are permitted to share. If a file exceeds GitHub's 100 MB per-file limit, use Git LFS or an appropriate data/model hosting service rather than a normal Git upload.
+These files are required by the dashboard. Only share datasets and model artifacts that you are permitted to publish.
 
-### 5. Run the Streamlit dashboard
+### 5. Run the Streamlit Dashboard
 
 ```bash
 python -m streamlit run L2-app.py
 ```
 
-Then open the local URL shown in the terminal, usually:
+Open the local URL displayed in your terminal, usually:
 
 ```text
 http://localhost:8501
 ```
 
-### 6. Open the notebook
+### 6. Open the Jupyter Notebook
 
 ```bash
 jupyter notebook Labmentix2.ipynb
 ```
 
-If Jupyter is not installed in the environment, install it with:
+If Jupyter is not installed:
 
 ```bash
 pip install notebook
 ```
 
-## Exploratory analysis snapshot
+## 📈 Exploratory Analysis Snapshot
 
-The completed analysis covered 52,930 transaction records. Some key observations from the analysis include:
+The completed analysis covered **52,930 transaction records**.
 
-- Ratings were concentrated at the higher end of the 1–5 scale; rating 5 was the most frequent score.
-- Couples were the most common visit-mode group in the transaction data.
-- Sacred Monkey Forest Sanctuary was the most frequently visited attraction in the analyzed data.
-- Water Parks had the highest average rating among attraction types in the reported analysis.
-- Business visitors had the highest average rating among visit modes in the reported analysis.
+Key observations:
 
-These are descriptive findings from this project's analyzed dataset, not predictions or claims about all tourism activity.
+- Rating 5 was the most frequently given rating.
+- Couples were the most common visit-mode group.
+- Sacred Monkey Forest Sanctuary was the most frequently visited attraction.
+- Water Parks had the highest average rating among attraction types.
+- Business visitors had the highest average rating among visit modes.
 
-## Notes and limitations
+These findings describe the analyzed dataset and should not be interpreted as conclusions about all tourism activity.
 
-- Prediction quality depends on the training data, preprocessing, selected features, and model evaluation. Add the actual evaluation metrics from your notebook here if you want to report model performance.
-- The dashboard expects the processed CSV and two model artifacts at the exact paths listed above.
-- Pickled/joblib model files should only be loaded from trusted sources. Keep the Python and scikit-learn versions compatible with the environment used to train the models.
-- The dashboard uses an online Unsplash image and Google Fonts for parts of its visual design; those visual elements may require an internet connection.
+## ⚠️ Notes and Limitations
 
-## Future improvements
+- Prediction quality depends on training data, preprocessing, selected features, and model evaluation.
+- The dashboard requires the processed dataset and trained models at the specified paths.
+- Pickled and Joblib model files should only be loaded from trusted sources.
+- Python and Scikit-learn versions should be compatible with the training environment.
+- Some dashboard design elements use online Unsplash images and Google Fonts.
 
-- Add model evaluation metrics and visualizations to the dashboard.
+## 🔮 Future Improvements
+
+- Add model evaluation metrics and visualizations.
 - Add automated tests for data processing and prediction inputs.
-- Deploy the Streamlit app and link the live demo here.
-- Add a data dictionary describing each field in the processed dataset.
+- Deploy the Streamlit dashboard online.
+- Add a detailed data dictionary.
+- Improve prediction performance with additional data and model tuning.
 
-## Author
+## 👩‍💻 Author
 
-**Prachi**  
-Github-["**PTarmale**"](https://github.com/PTarmale)
+**Prachi**
+
+GitHub: [PTarmale](https://github.com/PTarmale)
 
 ---
 
-If you found this project useful, feel free to ⭐ the repository.
+⭐ If you find this project useful, feel free to star the repository!
