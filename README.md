@@ -150,7 +150,7 @@ These are descriptive findings from this project's analyzed dataset, not predict
 ## Author
 
 **Prachi**  
-Add your preferred portfolio, LinkedIn, or GitHub profile link here.
+Github-"**PTarmale**"
 
 ---
 
