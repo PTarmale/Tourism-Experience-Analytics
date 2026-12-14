@@ -11,7 +11,7 @@
 
 Download the complete screen recording of the TravelScope dashboard:
 
-### [📥 Download TravelScope Dashboard Demo (ZIP)](demo/TravelScope-Demo.zip)
+[### [📥 Download TravelScope Dashboard Demo (ZIP)](demo/TravelScope-Demo.zip)](https://github.com/PTarmale/Tourism-Experience-Analytics/blob/main/Screen%20Recording%202026-12-14%20184346.zip)
 
 The demonstration covers all four dashboard pages:
 
